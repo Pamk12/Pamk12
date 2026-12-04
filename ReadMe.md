@@ -8,9 +8,17 @@
 
 Building cloud-native web applications, distributed REST APIs, and AI-automated evaluation & data pipelines.
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/pritamkarmakar12)
-[[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:pritam1234official@gmail.com)
-[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Pamk12)
+<p>
+  <a href="https://linkedin.com/in/pritamkarmakar12">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:pritam1234official@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Pamk12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 </div>
 
@@ -28,9 +36,7 @@ Building cloud-native web applications, distributed REST APIs, and AI-automated 
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-[https://skillicons.dev/icons?i=python,java,ts,js,c,react,nextjs,redux,tailwind,fastapi,flask,nodejs,express,nestjs,prisma,postgres,mongodb,mysql,docker,linux,git,github,vercel]
-
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,c,react,nextjs,redux,tailwind,fastapi,flask,nodejs,express,nestjs,prisma,postgres,mongodb,mysql,docker,linux,git,github,vercel" alt="Tech Stack" />
 </div>
 
 ---
