@@ -1,209 +1,91 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=38&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=PRITAM+KARMAKAR;AI%2FML+Developer;Full+Stack+Vibe+Coder;Building+Ideas+Into+Reality" alt="Typing SVG" />
+# Hi there, I'm Pritam Karmakar 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=220&section=header&text=Welcome%20to%20My%20Universe&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+**2026 B.Tech CSE Graduate | Full-Stack Developer & AI Systems Builder**
 
-<p align="center">
-  <a href="https://linkedin.com/in/pritamkarmakar12">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+Building cloud-native web applications, distributed REST APIs, and AI-automated evaluation & data pipelines.
 
-  <a href="mailto:pritam1234official@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://portfolio-88ce9.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=Pamk12&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/pritamkarmakar12)
+[[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:pritam1234official@gmail.com)
+[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Pamk12)
+[https://komarev.com/ghpvc/?username=Pamk12&color=0f3d5e&style=for-the-badge&label=PROFILE+VIEWS]
 
 </div>
 
 ---
 
-# 💫 AI/ML Developer • Full Stack Vibe Coder
+## 🧑‍💻 About Me
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
-
-## ⚡ Introduction
-
-```bash
-> Hello World!
-```
-
-I'm **Pritam Karmakar**, a passionate developer who loves building scalable web applications, AI-powered systems, and modern user experiences.
-
-🎓 Completed **B.Tech in Computer Science & Engineering**
-📅 Graduated in **May 2026**
-📊 CGPA: **8.06**
-
-💡 Passionate About:
-
-* Artificial Intelligence & Machine Learning
-* Full Stack Web Development
-* Backend Engineering
-* Real-time Applications
-* Creative Frontend UI/UX
-
-<br clear="right"/>
+- 🎓 **Education:** B.Tech in Computer Science & Engineering, **KIIT University** (2022–2026) — **CGPA: 8.06 / 10**
+- ☁️ **Focus Areas:** Cloud-native full-stack engineering, distributed REST APIs, and AI-assisted development & testing automation
+- 🏆 **Certified Contributor:** Web Development Contributor for **IEEE AP-S & MTT-S Society, Bhubaneswar** (15+ event websites, 90+ Lighthouse scores)
+- 📍 **Location:** Bandel, Hooghly, West Bengal, India
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
+**Languages & Core CS**  
+[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
+[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white]
+[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white]
 
-<table>
-<tr>
-<td valign="top" width="25%">
+**Frontend**  
+[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB]
+[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white]
+[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white]
+[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white]
+[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white]
+[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white]
 
-### 💻 Frontend
+**Backend, APIs & Databases**  
+[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white]
+[https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white]
+[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white]
+[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white]
+[https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white]
+[https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white]
+[https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white]
+[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&perline=4" />
-</p>
-
-</td>
-
-<td valign="top" width="25%">
-
-### ⚙ Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,fastapi,mongodb,postgres,firebase&perline=4" />
-</p>
-
-</td>
-
-<td valign="top" width="25%">
-
-### 🧠 AI / ML
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow&perline=3" />
-</p>
-
-<div align="center">
-
-`Machine Learning`
-`Data Analysis`
-
-</div>
-
-</td>
-
-<td valign="top" width="25%">
-
-### 🛠 Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux,docker&perline=4" />
-</p>
-
-</td>
-</tr>
-</table>
-
-</div>
+**AI, ML & Cloud/DevOps**  
+[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white]
+[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white]
+[https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black]
+[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
+[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black]
+[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
+[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white]
 
 ---
 
-# 📊 GitHub Analytics
+## 🚀 Featured Projects
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Pamk12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Pamk12&theme=tokyonight&hide_border=true&background=0D1117"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pamk12&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
-
-</div>
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| [**AI Assistant Comparison Hub**](https://github.com/Pamk12/AI-Agent-Comparision) | React, FastAPI, Groq, Hugging Face | Dual-agent platform comparing Groq Llama 3.1 vs. containerized Qwen-0.5B with a deterministic 15-prompt evaluation engine (`run_evals.py`) and PDF report export. |
+| [**Buyer Lead Management CRM**](https://github.com/Pamk12/buyer-lead-app) | Next.js, TypeScript, PostgreSQL, Prisma | Full-stack CRM with Google OAuth, RBAC, server-side pagination, URL-synced filters, bulk CSV import/export, and API rate limiting. |
+| [**Twitter Sentiment Analysis**](https://github.com/Pamk12/Sentiment-Analysis-Twitter) | Python, Scikit-learn, TF-IDF, Flask | NLP classification pipeline improving accuracy from ~74% to 87%+ with compressed `.pkl.gz` inference served via Flask REST API. |
+| [**Books REST API**](https://github.com/Pamk12/BackendAPI_First) | NestJS, TypeScript, Node.js | Modular RESTful API with Bearer token authentication and multi-parameter query filtering. |
+| [**Full-Stack Notes App**](https://github.com/Pamk12/FullStackNotesApp) | React, TypeScript, Express, MongoDB | Notes application featuring Google OAuth2 (Passport.js) and Email + OTP verification. |
+| [**Gridlock Tic-Tac-Toe**](https://github.com/Pamk12/gridlock-tic-tac-toe) | JavaScript, Vite, Node.js | Responsive browser game featuring an unbeatable Minimax AI opponent and round score tracking. |
 
 ---
 
-# 🏆 GitHub Trophies
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Pamk12&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Pamk12&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pamk12&layout=compact&theme=tokyonight&hide_border=true" />
 
-</div>
+<br />
 
----
-
-# 📈 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
-
-</div>
-
----
-
-# 🚀 Current Focus
-
-```yaml
-Learning:
-  - Advanced AI/ML Systems
-  - Cloud & DevOps
-  - Scalable Backend Architectures
-
-Building:
-  - AI Powered Applications
-  - Real-time Platforms
-  - Full Stack Systems
-
-Goal:
-  - Become a top-tier Software Engineer
-```
-
----
-
-# 🌟 Fun Zone
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</div>
-
----
-
-# 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/pritamkarmakar12">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:pritam1234official@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://portfolio-88ce9.web.app/">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## ✨ "Code. Create. Innovate. Repeat." ✨
-
-⭐ From [Pritam Karmakar](https://github.com/Pamk12)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pamk12&theme=tokyonight&hide_border=true" />
 
 </div>
