@@ -1,8 +1,8 @@
 <div align="center">
 
-[https://capsule-render.vercel.app/api?type=waving&color=0:0f3d5e,100:00b4d8&height=200&section=header&text=Pritam%20Karmakar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=2026%20B.Tech%20CSE%20%7C%20Full-Stack%20%26%20AI%20Systems%20Developer&descAlignY=60&descSize=16]
+[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Pritam%20Karmakar&fontSize=42&animation=fadeIn]
 
-[[https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Cloud-Native+Web+Apps+%26+REST+APIs;Engineering+AI-Automated+Evaluation+Pipelines;2026+B.Tech+CSE+Graduate+%7C+KIIT+University]](https://github.com/Pamk12)
+[[https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Building+Cloud-Native+Web+Apps+%26+REST+APIs;Engineering+AI-Automated+Evaluation+Pipelines;2026+B.Tech+CSE+Graduate+%7C+KIIT+University]](https://github.com/Pamk12)
 
 [[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/pritamkarmakar12)
 [[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:pritam1234official@gmail.com)
@@ -12,6 +12,8 @@
 
 ---
 
+<img align="right" alt="Coding" width="320" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
+
 ## 🧑‍💻 About Me
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering, **KIIT University** (2022–2026) — **CGPA: 8.06 / 10**
@@ -19,45 +21,17 @@
 - 🏆 **Certified Contributor:** Web Development Contributor for **IEEE AP-S & MTT-S Society, Bhubaneswar** (15+ event websites, 90+ Lighthouse scores)
 - 📍 **Location:** Bandel, Hooghly, West Bengal, India
 
+<br clear="right"/>
+
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Core CS**  
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
-[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white]
-[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white]
+<div align="center">
 
-**Frontend**  
-[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white]
-[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white]
-[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white]
-[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white]
-[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white]
+[https://skillicons.dev/icons?i=python,java,ts,js,c,react,nextjs,redux,tailwind,fastapi,flask,nodejs,express,nestjs,prisma,postgres,mongodb,mysql,docker,linux,git,github,vercel]
 
-**Backend, APIs & Databases**  
-[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white]
-[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white]
-[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white]
-[https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white]
-[https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white]
-[https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white]
-[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
-
-**AI, ML & Cloud/DevOps**  
-[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white]
-[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white]
-[https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black]
-[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
-[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black]
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
-[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white]
+</div>
 
 ---
 
@@ -74,12 +48,23 @@
 
 ---
 
-## 📊 3D Contribution Graph
+## 📊 GitHub Analytics & Trophies
 
 <div align="center">
 
-[./profile-3d-contrib/profile-night-rainbow.svg]
+[https://github-profile-trophy.vercel.app/?username=Pamk12&theme=tokyonight&no-frame=true&margin-w=15]
 
-[https://capsule-render.vercel.app/api?type=waving&color=0:0f3d5e,100:00b4d8&height=100&section=footer]
+<br />
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Pamk12&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pamk12&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br />
+
+[https://streak-stats.demolab.com?user=Pamk12&theme=tokyonight&hide_border=true]
+
+<br />
+
+[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pamk12&theme=tokyo-night]
 
 </div>
