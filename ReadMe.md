@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="100%" alt="RGB Neon Banner" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+
 # Hi there, I'm Pritam Karmakar 👋
 
 **2026 B.Tech CSE Graduate | Full-Stack Developer & AI Systems Builder**
@@ -18,11 +20,11 @@ Building cloud-native web applications, distributed REST APIs, and AI-automated 
   </a>
 </p>
 
+<img width="100%" alt="RGB Neon Divider" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+
 </div>
 
----
-
-<img align="right" width="280" alt="Developer Banner" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
+<img align="right" width="260" alt="Developer Coding" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
 
 ## 🧑‍💻 About Me
 
@@ -56,14 +58,8 @@ Building cloud-native web applications, distributed REST APIs, and AI-automated 
 
 ---
 
-## 📊 GitHub Streak & Stats
+## 🔥 GitHub Streak
 
 <div align="center">
-  <p>
-    <img src="https://streak-stats.demolab.com?user=Pamk12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </p>
-  <p>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pamk12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pamk12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </p>
+  <img src="https://streak-stats.demolab.com?user=Pamk12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
