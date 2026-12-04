@@ -1,15 +1,12 @@
 <div align="center">
 
-# Hi there, I'm Pritam Karmakar 👋
+[https://capsule-render.vercel.app/api?type=waving&color=0:0f3d5e,100:00b4d8&height=200&section=header&text=Pritam%20Karmakar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=2026%20B.Tech%20CSE%20%7C%20Full-Stack%20%26%20AI%20Systems%20Developer&descAlignY=60&descSize=16]
 
-**2026 B.Tech CSE Graduate | Full-Stack Developer & AI Systems Builder**
-
-Building cloud-native web applications, distributed REST APIs, and AI-automated evaluation & data pipelines.
+[[https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Cloud-Native+Web+Apps+%26+REST+APIs;Engineering+AI-Automated+Evaluation+Pipelines;2026+B.Tech+CSE+Graduate+%7C+KIIT+University]](https://github.com/Pamk12)
 
 [[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/pritamkarmakar12)
 [[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:pritam1234official@gmail.com)
 [[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Pamk12)
-[https://komarev.com/ghpvc/?username=Pamk12&color=0f3d5e&style=for-the-badge&label=PROFILE+VIEWS]
 
 </div>
 
@@ -77,15 +74,12 @@ Building cloud-native web applications, distributed REST APIs, and AI-automated 
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 3D Contribution Graph
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Pamk12&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pamk12&layout=compact&theme=tokyonight&hide_border=true" />
+[./profile-3d-contrib/profile-night-rainbow.svg]
 
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pamk12&theme=tokyonight&hide_border=true" />
+[https://capsule-render.vercel.app/api?type=waving&color=0:0f3d5e,100:00b4d8&height=100&section=footer]
 
 </div>
